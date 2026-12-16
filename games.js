@@ -1,6 +1,7 @@
 (() => {
   const INK = '#1b1b2f';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const inView = el => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
 
   // '#' = sprite colour, 'o' = white highlight, 'k' = ink outline
   const SPRITES = {
@@ -73,8 +74,7 @@
     lbShots = false;
     lbFrame.replaceChildren();
     document.body.style.overflow = '';
-    const r = preview.getBoundingClientRect();
-    if (r.bottom > 0 && r.top < innerHeight) preview.play().catch(() => {});
+    if (kvDone && inView(preview)) preview.play().catch(() => {});
   }
   document.getElementById('lbClose').addEventListener('click', closeLB);
   lb.addEventListener('click', e => { if (e.target === lb) closeLB(); });
@@ -116,10 +116,19 @@
   });
 
   /* ---------- duel: muted preview loop, full video with sound on demand ---------- */
+  // the key visual shows first; ~3s after the stage is first seen it dissolves into the video
   const preview = document.querySelector('.stage__video');
+  const kv = document.querySelector('.stage__kv');
+  let kvDone = !kv || reduce, kvTimer = null;
+  if (kvDone && kv) kv.classList.add('is-hidden');
   new IntersectionObserver(([e]) => {
-    if (e.isIntersecting && lb.hidden) preview.play().catch(() => {});
-    else preview.pause();
+    if (!e.isIntersecting || !lb.hidden) { preview.pause(); return; }
+    if (kvDone) { preview.play().catch(() => {}); return; }
+    kvTimer = kvTimer || setTimeout(() => {
+      kvDone = true;
+      kv.classList.add('is-hidden');
+      if (inView(preview) && lb.hidden) preview.play().catch(() => {});
+    }, 3000);
   }, { threshold: .25 }).observe(preview);
   document.querySelector('.stage__play').addEventListener('click', e => {
     const v = document.createElement('video');
