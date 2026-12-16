@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Works</title>
+<meta name="description" content="Game works — 色彩小女巫 The Color Witch, 鬥球 Bounce Duel.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Press+Start+2P&family=Noto+Sans+TC:wght@500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="games.css">
+</head>
+<body>
+<script src="pixel.js"></script>
+
+<header class="g-hd">
+  <a class="g-btn g-btn--ghost" href="index.html" data-pixel="back">◀ BACK</a>
+  <span class="g-hd__r">GAME WORKS — 02</span>
+</header>
+
+<main>
+  <!-- title screen -->
+  <section class="hero">
+    <h1 class="hero__title" aria-label="Game Works">
+      <span class="hero__row"><b style="--i:0">G</b><b style="--i:1">A</b><b style="--i:2">M</b><b style="--i:3">E</b></span>
+      <span class="hero__row hero__row--2"><b style="--i:4">W</b><b style="--i:5">O</b><b style="--i:6">R</b><b style="--i:7">K</b><b style="--i:8">S</b></span>
+    </h1>
+    <p class="hero__zh">遊戲作品</p>
+    <p class="hero__count">02 TITLES</p>
+    <p class="hero__scroll">SCROLL <span class="blink">▼</span></p>
+    <i class="spr" data-spr="star" data-c="#ffd23f" style="--x:9%;--y:16%;--d:0s"></i>
+    <i class="spr" data-spr="heart" data-c="#ff5fa2" style="--x:58%;--y:12%;--d:.4s"></i>
+    <i class="spr" data-spr="drop" data-c="#7b5cff" style="--x:84%;--y:30%;--d:.8s"></i>
+    <i class="spr" data-spr="ball" data-c="#ff8a3d" style="--x:22%;--y:76%;--d:.2s"></i>
+    <i class="spr" data-spr="spark" data-c="#3ec1ff" style="--x:46%;--y:84%;--d:.6s"></i>
+    <i class="spr" data-spr="spark" data-c="#2ee59d" style="--x:74%;--y:70%;--d:1s"></i>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="band__track">
+      <span>PRESS START</span><i>✦</i><span class="zh">色彩小女巫</span><i>✦</i><span>THE COLOR WITCH</span><i>✦</i><span class="zh">鬥球</span><i>✦</i><span>BOUNCE DUEL</span><i>✦</i>
+      <span>PRESS START</span><i>✦</i><span class="zh">色彩小女巫</span><i>✦</i><span>THE COLOR WITCH</span><i>✦</i><span class="zh">鬥球</span><i>✦</i><span>BOUNCE DUEL</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- stage 01 -->
+  <section class="stage stage--witch" aria-labelledby="witchTitle">
+    <div class="stage__media" data-stairs="left">
+      <button class="shots" aria-label="放大檢視截圖">
+        <img class="is-on" src="games/witch-1.webp" alt="色彩小女巫 標題畫面" style="--pos: 100% 50%">
+        <img src="games/witch-2.webp" alt="色彩小女巫 森林場景" style="--pos: 50% 50%">
+        <img src="games/witch-3.webp" alt="色彩小女巫 混色戰鬥" style="--pos: 30% 50%">
+        <img src="games/witch-4.webp" alt="色彩小女巫 禁域試煉" style="--pos: 12% 50%">
+      </button>
+      <div class="shots__nav">
+        <button class="shots__btn" data-step="-1" aria-label="上一張">◀</button>
+        <span class="shots__count"><b id="shotNo">01</b> / 04</span>
+        <button class="shots__btn" data-step="1" aria-label="下一張">▶</button>
+      </div>
+    </div>
+    <p class="stage__en">THE COLOR WITCH</p>
+    <h2 class="stage__title" id="witchTitle"><span>色</span><span>彩</span><span>小</span><span>女</span><span>巫</span></h2>
+    <img class="walker" src="games/witch-walk.gif" alt="" aria-hidden="true">
+    <div class="stage__info">
+      <p class="stage__desc">以「混色」與「對比色」為核心概念的學習型小遊戲。直接在瀏覽器裡就能玩，手機也能用觸控操作。</p>
+      <ul class="stickers"><li>ADVENTURE</li><li>RPG</li><li>HTML5</li><li>GODOT</li><li>FREE</li></ul>
+      <div class="stage__actions">
+        <a class="g-btn" href="https://yenbowie.itch.io/the-color-witch" target="_blank" rel="noopener">▶ 在 itch.io 遊玩</a>
+      </div>
+    </div>
+    <i class="spr" data-spr="drop" data-c="#7b5cff" style="--x:34%;--y:84%;--d:.3s"></i>
+  </section>
+
+  <!-- stage 02 -->
+  <section class="stage stage--duel" aria-labelledby="duelTitle">
+    <div class="stage__media" data-stairs="right">
+      <video class="stage__video" src="games/duel-preview.mp4" poster="games/duel-poster.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      <button class="stage__tag stage__play" data-video="games/duel.mp4">▶ 觀看介紹影片 4:04</button>
+    </div>
+    <p class="stage__en">BOUNCE DUEL</p>
+    <h2 class="stage__title" id="duelTitle"><span>鬥</span><span>球</span></h2>
+    <p class="stage__sub">對戰・討伐・試煉</p>
+    <div class="stage__info">
+      <p class="stage__desc">講究操作的彈跳對戰遊戲。抓準角度、精準防禦、精準閃避，再放出大招！同一台裝置最多 4 人同樂。</p>
+      <dl class="hud">
+        <div><dt>PLAYERS</dt><dd><span class="hud__bar" style="--n:4"></span>1–4</dd></div>
+        <div><dt>FIGHTERS</dt><dd><span class="hud__bar" style="--n:8"></span>2–8</dd></div>
+        <div><dt>GENRE</dt><dd>ACTION</dd></div>
+        <div><dt>PRICE</dt><dd>FREE</dd></div>
+      </dl>
+      <div class="stage__actions">
+        <a class="g-btn" href="https://apps.apple.com/tw/app/%E9%AC%A5%E7%90%83/id6814801406" target="_blank" rel="noopener">App Store ↗</a>
+        <a class="g-btn" href="https://play.google.com/store/apps/details?id=com.bounceduel.game" target="_blank" rel="noopener">Google Play ↗</a>
+      </div>
+    </div>
+    <div class="bounce" aria-hidden="true"><div class="bounce__y"><i class="ball" data-c="#ff8a3d"></i></div></div>
+  </section>
+</main>
+
+<footer class="g-ft">
+  <p class="g-ft__big">THANKS FOR PLAYING<span class="blink">_</span></p>
+  <div class="g-ft__row">
+    <a class="g-btn g-btn--ghost" href="index.html" data-pixel="back">◀ 回到作品集</a>
+    <span>© 2026 Yenbowie</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden>
+  <div class="lb__frame" id="lbFrame"></div>
+  <button class="g-btn g-btn--ghost lb__close" id="lbClose">✕ CLOSE</button>
+  <button class="shots__btn lb__step lb__step--prev" data-step="-1" aria-label="上一張" hidden>◀</button>
+  <button class="shots__btn lb__step lb__step--next" data-step="1" aria-label="下一張" hidden>▶</button>
+</div>
+
+<script src="games.js"></script>
+</body>
+</html>

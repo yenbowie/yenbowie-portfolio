@@ -1,0 +1,12 @@
+{
+  "Revelation":               { "id": "revelation", "title": "Revelation", "year": 2025, "music": "Crywolf — Somniomancer (Null Set) · 塞壬唱片-MSR", "preview": 35 },
+  "FR":                       { "id": "fr",         "title": "吐",       "year": 2025, "music": "mili — sustain++;", "preview": 5 },
+  "聲音":                      { "id": "koe",        "title": "聲音",        "year": 2024, "music": "Ugory — Żurawie", "preview": 30, "warn": true },
+  "自主製作 無題":               { "id": "mudai",      "title": "無題",        "year": 2024, "music": "Yamato Kasai — Butterfly Juicer", "preview": 12 },
+  "pen":                      { "id": "pen",        "title": "產品動畫練習",  "year": 2024, "music": "", "preview": 0.5 },
+  "1691752470279_交通號誌":      { "id": "signs",      "title": "交通號誌",     "year": 2023, "music": "pomodorosa — 東京都港区芝三丁目", "preview": 2 },
+  "collapse":                 { "id": "collapse",   "title": "Collapse",   "year": 2022, "music": "Ekcle feat. Owsey — Treading the Floors of the Sky", "preview": 8 },
+  "black":                    { "id": "black",      "title": "黒い",        "year": 2021, "music": "Saka — Stasis", "preview": 28 },
+  "blue moon":                { "id": "blue-moon",  "title": "Blue Moon",  "year": 2021, "music": "Autonne — Blue Moon", "preview": 10 },
+  "ocaen P":                  { "id": "ocean",      "title": "Ocean",      "year": 2021, "music": "j bliz — paradise", "preview": 2 }
+}

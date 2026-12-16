@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yenbowie — Visual Works</title>
+<meta name="description" content="Yenbowie — visual works archive.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=IBM+Plex+Mono:wght@400&family=Noto+Serif+TC:wght@300&family=DotGothic16&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script src="pixel.js"></script>
+
+<div class="loader" aria-hidden="true">
+  <div class="loader__in">
+    <div class="loader__row"><span class="loader__name">Yenbowie</span><span id="loadNum">000</span></div>
+    <div class="loader__line"><i id="loadBar"></i></div>
+    <div class="loader__row loader__sub"><span>Visual Works</span><span>Archive</span></div>
+  </div>
+</div>
+
+<header class="hd">
+  <a class="hd__name" href="#top">Yenbowie</a>
+  <nav class="hd__nav">
+    <button class="u is-on" data-view="slit">Slit</button>
+    <button class="u" data-view="index">Index</button>
+    <a class="u" href="#films">Film</a>
+    <a class="u" href="#about">About</a>
+  </nav>
+  <div class="hd__meta">
+    <button class="u" id="orderBtn">Order <span id="orderLabel">No.</span></button>
+    <span class="hd__clock">Taipei <span id="clock">00:00:00</span></span>
+  </div>
+</header>
+
+<main id="top">
+  <section class="intro">
+    <p class="intro__l"><span class="ln"><span>Visual Works</span></span><span class="ln"><span>Archive <b id="introCount">001—000</b></span></span></p>
+    <div>
+      <h1 class="intro__h">
+        <span class="ln" style="--i:0"><span>Every moment felt,</span></span>
+        <span class="ln" style="--i:1"><span>recorded — and</span></span>
+        <span class="ln" style="--i:2"><span><em>painted within.</em></span></span>
+      </h1>
+      <p class="intro__zh ln" style="--i:4"><span>記錄每一刻的感受，讓它在心裡沉澱成畫。</span></p>
+    </div>
+    <div class="intro__r">
+      <a class="badge" href="#works" aria-label="Scroll to works">
+        <svg class="badge__ring" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><path id="badgePath" d="M50,50 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0"/></defs>
+          <text><textPath href="#badgePath" textLength="250">Visual Works — Still &amp; Motion — Archive — </textPath></text>
+        </svg>
+        <svg class="badge__arrow" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 41v18M44 53l6 6 6-6"/></svg>
+      </a>
+      <p><span class="ln"><span>Scroll to scan —</span></span><span class="ln"><span>click a slit to open.</span></span></p>
+    </div>
+  </section>
+
+  <div class="ruler" aria-hidden="true"></div>
+
+  <section class="works" id="works">
+    <ol class="slits" id="slits"></ol>
+    <ol class="index" id="index" hidden></ol>
+  </section>
+
+  <section class="films" id="films">
+    <div class="films__pin">
+      <div class="films__head">
+        <p class="films__label">( Moving Image )</p>
+        <h2 class="films__h">Films <em>in motion</em></h2>
+        <p class="films__count"><span id="filmNo">01</span> / <span id="filmTotal">00</span></p>
+      </div>
+      <ol class="films__track" id="filmTrack"></ol>
+      <div class="films__foot"><span>Scroll →</span><div class="films__bar"><i id="filmBar"></i></div><span>Click to play with sound</span></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <p class="about__label">( About )</p>
+    <div class="about__body">
+      <p class="about__lead">Still worlds of architecture, light and quiet nature — built, then rendered as cinematic frames.</p>
+      <p class="about__zh">以建築、光與靜謐的自然為題材，創作如電影畫格般的視覺作品。</p>
+
+      <div class="cv">
+        <p class="cv__label">Profile</p>
+        <dl>
+          <div><dt>Name</dt><dd>顏伯宇</dd></div>
+          <div><dt>Education</dt><dd>臺北市立大學　學習與媒材設計學系<small>University of Taipei — Department of Learning and Materials Design</small></dd></div>
+          <div><dt>Current</dt><dd>2D 動作手機遊戲<a class="u" href="games.html" data-pixel>《鬥球》</a>開發與營運，於 iOS 與 Android 發布並持續維護<small>Developing and running Bounce Duel, a 2D action mobile game on iOS and Android</small></dd></div>
+          <div><dt></dt><dd>臺北市立大學　學習與媒材設計學系　系網維護<small>Maintaining the department website, University of Taipei</small></dd></div>
+          <div><dt>Experience</dt><dd>教育部環境教育團隊　影片剪輯，完成近 70 支 3–5 分鐘的環境教育影片<small>Video editor, Ministry of Education environmental education team — nearly 70 short films</small></dd></div>
+          <div><dt></dt><dd>LINE 貼圖「肉包」系列，累計 10 套以上，含主題、動態貼圖與表情貼<small>Creator of 10+ LINE sticker sets — themes, animated stickers and emoji</small></dd></div>
+          <div><dt></dt><dd>於 <a class="u" href="https://yenbowie.itch.io" target="_blank" rel="noopener">itch.io</a> 發表數款小遊戲<small>Several small games released on itch.io</small></dd></div>
+          <div><dt></dt><dd>經營 <a class="u" href="https://www.youtube.com/@yenbowie" target="_blank" rel="noopener">YouTube</a> 頻道，製作數支遊戲影片<small>Ran a YouTube channel of gaming videos</small></dd></div>
+          <div><dt></dt><dd>《魔物獵人 荒野》封禁之地　飛鳥隊獵人<small>Hunter, Avis Unit — the Forbidden Lands, Monster Hunter Wilds</small></dd></div>
+          <div><dt></dt><dd>臺北市立天文科學教育館　實習<small>Intern, Taipei Astronomical Museum</small></dd></div>
+          <div><dt></dt><dd>臺北市立中正高級中學　滑板社社長<small>President, Skateboard Club — Taipei Municipal Chung Cheng Senior High School</small></dd></div>
+          <div><dt></dt><dd>冰淇淋店與校內工讀<small>Part-time work at an ice cream shop and on campus</small></dd></div>
+          <div><dt>Interests</dt><dd>影像・遊戲・畫畫・摸索<small>Moving image, games, drawing, and finding things out along the way</small></dd></div>
+          <div><dt>Languages</dt><dd>中文<small>Mandarin Chinese — native</small></dd></div>
+          <div><dt></dt><dd>英文<small>English — everyday reading and conversation</small></dd></div>
+          <div><dt></dt><dd>日文<small>Japanese — learning, at a leisurely pace</small></dd></div>
+          <div><dt>Software</dt><dd>Godot・Blender・After Effects・Photoshop<small>Game engine, 3D, motion, image</small></dd></div>
+        </dl>
+      </div>
+    </div>
+    <dl class="about__info">
+      <div><dt>Email</dt><dd><a class="u" href="mailto:yenbowie@gmail.com">yenbowie@gmail.com</a></dd></div>
+      <div><dt>Instagram</dt><dd><a class="u" href="https://www.instagram.com/yen_bowie/" target="_blank" rel="noopener">@yen_bowie</a></dd></div>
+      <div><dt>YouTube</dt><dd><a class="u" href="https://www.youtube.com/@yenbowie" target="_blank" rel="noopener">@yenbowie</a></dd></div>
+      <div><dt>Based in</dt><dd>Taiwan</dd></div>
+      <div><dt>Works</dt><dd id="aboutCount">000</dd></div>
+      <div><dt>Films</dt><dd id="aboutFilms">00</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="marquee marquee--film" id="filmLoop"><div class="marquee__track"></div></div>
+  <div class="ft__spec" id="ftSpec"></div>
+  <div class="ft__bar">
+    <span>© 2026 Yenbowie. All rights reserved.</span>
+    <span class="ft__links">
+      <a class="u" href="https://www.instagram.com/yen_bowie/" target="_blank" rel="noopener">Instagram</a>
+      <a class="u" href="https://www.youtube.com/@yenbowie" target="_blank" rel="noopener">YouTube</a>
+      <a class="u" href="mailto:yenbowie@gmail.com">Email</a>
+    </span>
+    <span class="ft__right">
+      <a class="u" href="#top">Back to top ↑</a>
+      <a class="px-tag" href="games.html" data-pixel data-cursor="Play"><i></i>遊戲</a>
+    </span>
+  </div>
+</footer>
+
+<div class="viewer" id="viewer" aria-hidden="true">
+  <div class="viewer__bg"></div>
+  <img class="viewer__img" id="vImg" alt="">
+  <div class="viewer__zones">
+    <button data-cursor="Prev" data-go="-1" aria-label="Previous"></button>
+    <button data-cursor="Next" data-go="1" aria-label="Next"></button>
+  </div>
+  <div class="viewer__ui viewer__top">
+    <span id="vNo">000 / 000</span>
+    <span class="viewer__title" id="vTitle"></span>
+    <span class="viewer__act"><button class="u" data-info>Info +</button><button class="u" id="vClose">Close</button></span>
+  </div>
+  <aside class="viewer__ui note" id="vNote"><p class="note__no"></p><h3 class="note__title"></h3><p class="note__text"></p><dl class="note__meta"></dl></aside>
+  <div class="viewer__ui viewer__bottom">
+    <div class="viewer__hint"><span id="vSize"></span><span id="vHover">← → / Esc</span></div>
+    <div class="viewer__spec" id="vSpec"></div>
+  </div>
+</div>
+
+<div class="player" id="player" aria-hidden="true">
+  <div class="player__bg"></div>
+  <video class="player__video" id="pVideo" playsinline data-cursor="Pause"></video>
+  <div class="player__ui viewer__top">
+    <span id="pNo"></span>
+    <span class="viewer__title" id="pTitle"></span>
+    <span class="viewer__act"><button class="u" data-info>Info +</button><button class="u" id="pClose">Close</button></span>
+  </div>
+  <aside class="player__ui note" id="pNote"><p class="note__no"></p><h3 class="note__title"></h3><p class="note__text"></p><dl class="note__meta"></dl></aside>
+  <div class="player__ui player__bottom">
+    <div class="player__row">
+      <button class="u" id="pToggle">Pause</button>
+      <span id="pTime">00:00 / 00:00</span>
+      <span class="player__music" id="pMusic"></span>
+      <button class="u" id="pMute">Sound on</button>
+    </div>
+    <div class="player__scrub" id="pScrub"><i id="pProg"></i></div>
+  </div>
+</div>
+
+<div class="preview" id="preview"><img alt=""></div>
+<div class="cursor" id="cursor" aria-hidden="true"><i></i><span></span></div>
+
+<script src="works.js"></script>
+<script src="videos.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
