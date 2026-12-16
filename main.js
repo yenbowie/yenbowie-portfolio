@@ -83,6 +83,7 @@
   /* ---------- loader ---------- */
   const first = works.slice(0, 20).map(w => w.slit.querySelector('img'));
   let loaded = 0;
+  let isReady = false; // declared before the first tick: cached images can finish synchronously
   const tick = () => {
     loaded++;
     const p = Math.min(1, loaded / first.length);
@@ -93,7 +94,6 @@
   first.forEach(img => (img.complete ? tick() : (img.onload = img.onerror = tick)));
   setTimeout(ready, 5000);
 
-  let isReady = false;
   function ready() {
     if (isReady) return;
     isReady = true;
